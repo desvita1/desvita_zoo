@@ -6,12 +6,12 @@
 }
 
 body{
-    background:linear-gradient(135deg,#E0F2FE,#BAE6FD,#F0F9FF)!important;
+    background:linear-gradient(135deg,#FAF5EB,#EADBC8,#D6BFA0)!important;
     overflow-x:hidden;
 }
 
 header{
-    background:linear-gradient(90deg,#0284c7,#0ea5e9);
+    background:linear-gradient(90deg,#78350f,#92400e);
     padding:20px;
     text-align:center;
 }
